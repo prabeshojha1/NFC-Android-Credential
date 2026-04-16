@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Student ID</string>
+    <string name="servicedesc">Student Credential Service</string>
+    <string name="aiddesc">Student Credential AID</string>
+</resources>
